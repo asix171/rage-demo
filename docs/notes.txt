@@ -1,0 +1,9 @@
+Python 虚拟环境用于隔离项目依赖，避免不同项目之间的包版本冲突。
+
+创建虚拟环境命令是 python -m venv .venv。
+
+Windows 激活命令是 .venv\Scripts\activate。
+
+macOS 或 Linux 激活命令是 source .venv/bin/activate。
+
+退出虚拟环境使用 deactivate。
